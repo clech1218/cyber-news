@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:32:00Z",
- "period": "Covers 22 to 28 December, to catch up on the Christmas period",
- "bottomLine": "Suppliers are the weak point this week. Most of today's stories began with a breach or flaw at a software or service provider. Two need a same-day check: PaperCut and HaloPSA.",
+ "updated": "2026-12-28T16:53:00Z",
+ "period": "Covers December 22 to 28, to catch up on the holiday period",
+ "bottomLine": "This week's attacks hit state governments, online checkouts and software that many US companies rely on. Three need a same-day check: PaperCut, HaloPSA and ServiceNow.",
  "stories": [
   {
-   "headline": "Print servers running PaperCut are under attack, with a fix due tonight",
-   "what": "Attackers are using AI-built methods to break into PaperCut NG and MF print servers that can be reached from the internet. The fix is due at 11pm UK time on 28 December.",
+   "headline": "Print servers running PaperCut are under attack, with a fix due this evening",
+   "what": "Attackers are using AI-built methods to break into PaperCut NG and MF print servers that can be reached from the internet. The fix is due at 5 PM Central on December 28.",
    "why": "PaperCut expects criminals to work out the fix within one or two days. Ask IT whether you run it, and take it off the internet until it is updated.",
    "action": "Act today",
    "sources": [
@@ -23,10 +23,9 @@
   },
   {
    "headline": "HaloPSA, a tool used by IT support firms, went offline after a break-in method was published",
-   "what": "A researcher released a way to take over HaloPSA servers without a login. Halo took every hosted customer offline, including in the UK, and later reported them patched and restored.",
+   "what": "A researcher released a way to take over HaloPSA servers without a login. Halo took every hosted customer offline, and later reported them patched and restored.",
    "why": "These systems can hold passwords for many clients at once. Ask your IT provider whether it uses HaloPSA, and whether it runs its own copy, which it must fix itself. No break-ins had been reported at the time of the article.",
    "action": "Act today",
-   "uk": true,
    "sources": [
     {
      "name": "The Hacker News",
@@ -37,6 +36,24 @@
      "name": "Brandefense (service restored)",
      "date": "2026-12-28",
      "url": "https://brandefense.io/security-news/halopsa-halo2shell-service-restoration/"
+    }
+   ]
+  },
+  {
+   "headline": "ServiceNow flaw was used in attacks, and companies that host it themselves must install the fix",
+   "what": "The flaw lets attackers run their own code on ServiceNow without a login. ServiceNow says it saw limited attacks before the fix, and has already updated the systems it hosts.",
+   "why": "CISA, the US cyber agency, gave federal agencies until December 25 to fix it and urged private companies to move quickly too. Ask IT whether you host your own copy and whether it is updated.",
+   "action": "Act today",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-23",
+     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-18",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
     }
    ]
   },
@@ -59,42 +76,77 @@
    ]
   },
   {
-   "headline": "Fidelity is the third UK investment platform to report a breach this month",
-   "what": "Names, emails, birth dates and postcodes were taken through a platform used to email customers. Fidelity says money and investments are safe, and has not said how many people are affected.",
-   "why": "Hargreaves Lansdown and AJ Bell also reported breaches in December. Expect convincing scam messages aimed at UK investors, including your own staff.",
+   "headline": "Cyberattacks disrupt state unemployment systems, and Omaha confirms ransomware",
+   "what": "Kansas's governor says attacks have hit unemployment systems in more than 30 states. Kansas, Missouri and Maryland have declared emergencies. Omaha and Douglas County say data was stolen and they are being extorted.",
+   "why": "Kansas says stolen data includes Social Security numbers of people who filed claims since July 2018. Expect delays in state services, and ask HR to watch for false unemployment claims in employees' names.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "The Record",
+     "date": "2026-12-23",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    }
+   ]
+  },
+  {
+   "headline": "Card-stealing code found on DigiCert checkout and in scripts used by Barnes & Noble",
+   "what": "Security firm Sansec says criminals tampered with outside services that these websites load, such as translation and privacy tools. The article does not say whether either company has confirmed stolen cards.",
+   "why": "Your payment page can be compromised without anyone touching your own systems. If you sell online, ask which outside scripts run at checkout and who monitors them.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-23",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-24",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ]
+  },
+  {
+   "headline": "Guitar Center breach exposed payment cards of about 4.3 million customers",
+   "what": "Attackers used an old, forgotten server to copy online orders going back to 2015, and obtained the key that unlocked the card numbers. Security codes were not included.",
+   "why": "Old systems and old data turned one break-in into a national incident. Ask what customer payment data you still hold, and which retired systems are still online.",
    "action": "Be aware",
-   "uk": true,
    "sources": [
     {
      "name": "The Record",
-     "date": "2026-12-23",
-     "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+     "date": "2026-12-22",
+     "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
     }
    ]
   },
   {
-   "headline": "Attack on accounting software firm Cegid cut 22,000 French businesses off from their bank link",
-   "what": "Cegid took two services offline that carry statements and payments between banks and accounting software. Online bank Qonto then saw small test payments attempted on a few accounts.",
-   "why": "One supplier outage stopped thousands of firms paying through their usual route. Check that finance has a manual way to make urgent payments.",
+   "headline": "Voya Financial says attackers took personal data on financial advisors",
+   "what": "Two online portals were breached in October. State filings show names and Social Security numbers of more than 8,400 advisors were exposed. Voya says customer funds were not affected.",
+   "why": "Voya has not said whether customer data was also taken. If it runs a retirement or benefits plan for your company, ask for a written answer.",
    "action": "Check exposure",
    "sources": [
     {
-     "name": "The Record",
+     "name": "BleepingComputer",
      "date": "2026-12-23",
-     "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
     }
    ]
   },
   {
-   "headline": "Requests for emergency cyber help have more than quadrupled at Wiz",
-   "what": "The cloud security firm says weekly calls to its incident team are running at 4.5 times their earlier level over the past three weeks. Much of that comes from one Microsoft web server flaw, known as NemesIIS.",
-   "why": "Outside help may be harder to get at short notice. Confirm that your incident response contract is active and who can call on it. Wiz says it is too soon to call this a lasting trend.",
-   "action": "Check exposure",
+   "headline": "Coinbase lost company money to a Christmas Day attack",
+   "what": "Attackers used a flaw in how Coinbase processes deposits. It says the loss was a small amount of its own cash and that customer funds are safe. Outside researchers point to about $80 million in withdrawals, which Coinbase has not confirmed.",
+   "why": "Attackers chose a day when few people were at work. Check who is watching your payment systems over New Year.",
+   "action": "Be aware",
    "sources": [
     {
-     "name": "Wiz",
-     "date": "2026-12-23",
-     "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data"
+     "name": "BleepingComputer",
+     "date": "2026-12-26",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-25",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
     }
    ]
   },
@@ -115,39 +167,18 @@
      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
    ]
-  },
-  {
-   "headline": "Ransomware group threatens to publish files from a leading French law firm",
-   "what": "Darrois Villey confirmed a cyberattack. The Anubis group says it did it, claims nearly a terabyte of files including merger papers, and threatens to release them on 29 December. The firm has not confirmed any theft of client data.",
-   "why": "Law firms hold their clients' most sensitive deals and disputes. The firm also warns that people are impersonating its partners, so verify unexpected requests by phone.",
-   "action": "Be aware",
-   "sources": [
-    {
-     "name": "The Record",
-     "date": "2026-12-28",
-     "url": "https://therecord.media/france-cyberattack-ransomware-anubis"
-    }
-   ]
-  },
-  {
-   "headline": "Mistral AI tells some customers to replace passwords after a breach",
-   "what": "An unknown party got into a limited number of the online workspaces used by its Vibe coding tool, created on 3 and 4 November. Mistral cannot say what was copied.",
-   "why": "Staff often paste code and access keys into AI tools. If your developers use Vibe, check for Mistral's notice and replace any keys stored there.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-28",
-     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    }
-   ]
   }
  ],
- "uk": {
-  "status": "We found nothing new from the NCSC in this period. Its news list could not be read in full, so check the NCSC site if in doubt.",
-  "text": "Its latest alert that we found still stands: attackers are exploiting a flaw in Microsoft's .NET Framework, which runs many business websites. The NCSC urges UK organisations to install Microsoft's update immediately.",
-  "date": "2026-12-09",
-  "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+ "government": {
+  "status": "Hackers broke into a Justice Department emergency messaging system through a Microsoft web server flaw known as NemesIIS, according to the security firm that found the breach. The department confirms an incident on an older system, which is now offline. It has not confirmed reports that data on federal staff was taken.",
+  "text": "Microsoft fixed the flaw on December 8. Security firms have since reported thousands of affected servers. Ask IT to confirm that every public-facing Microsoft web server is updated.",
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "date": "2026-12-16",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+   }
+  ]
  },
  "coverage": [
   {
@@ -158,17 +189,17 @@
   {
    "name": "The Record",
    "url": "https://therecord.media/",
-   "note": "Read, as of 3pm UK time on 28 December."
+   "note": "Read, as of 9 AM Central on December 28."
   },
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/",
-   "note": "Read, as of early morning on 28 December."
+   "note": "Read, as of the evening of December 27."
   },
   {
    "name": "NCSC",
    "url": "https://www.ncsc.gov.uk/",
-   "note": "Partly read. Homepage only, with nothing new found."
+   "note": "Partly read. This is the UK cyber agency, so we include its alerts only when they matter to US readers."
   },
   {
    "name": "Mandiant",
@@ -178,17 +209,17 @@
   {
    "name": "Cisco Talos",
    "url": "https://blog.talosintelligence.com/",
-   "note": "Read. Nothing new since 17 December."
+   "note": "Read. Nothing new since December 17."
   },
   {
    "name": "The DFIR Report",
    "url": "https://thedfirreport.com/",
-   "note": "Read. Latest report is 14 December."
+   "note": "Read. Latest report is December 14."
   },
   {
    "name": "Google Project Zero",
    "url": "https://projectzero.google/",
-   "note": "Read. Latest post is 18 December and is for engineers, so it is not included."
+   "note": "Read. Latest post is December 18 and is for engineers, so it is not included."
   },
   {
    "name": "Wiz",

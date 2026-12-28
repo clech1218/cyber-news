@@ -1,6 +1,6 @@
 # Cyber news briefing
 
-The day's most important cybersecurity stories, condensed for executives.
+The day's most important cybersecurity stories, condensed for US executives.
 
 **Read it at https://clech1218.github.io/cyber-news/**
 
