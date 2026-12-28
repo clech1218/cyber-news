@@ -59,7 +59,7 @@
   },
   {
    "headline": "Stolen Ivanti passwords were used to enter customers' Microsoft systems",
-   "what": "Attackers reached a database of customer credentials at Ivanti, an IT service desk supplier, then used them to search customers' mailboxes. Ivanti shut the cloud service down on 21 December.",
+   "what": "Attackers reached a database of customer credentials at Ivanti, an IT service desk supplier, then used them to search customers' mailboxes. Ivanti shut the cloud service down on December 21.",
    "why": "Hundreds of customers reported attempts. If you use Ivanti's cloud service desk, treat every password or key shared with it as stolen and replace it.",
    "action": "Check exposure",
    "sources": [
@@ -108,7 +108,7 @@
   },
   {
    "headline": "Guitar Center breach exposed payment cards of about 4.3 million customers",
-   "what": "Attackers used an old, forgotten server to copy online orders going back to 2015, and obtained the key that unlocked the card numbers. Security codes were not included.",
+   "what": "Attackers used an old server to copy online orders going back to 2015, and obtained the key that unlocked the card numbers. Security codes were not included.",
    "why": "Old systems and old data turned one break-in into a national incident. Ask what customer payment data you still hold, and which retired systems are still online.",
    "action": "Be aware",
    "sources": [
