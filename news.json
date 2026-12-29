@@ -1,86 +1,130 @@
 {
- "updated": "2026-12-28T16:53:00Z",
- "period": "Covers December 22 to 28, to catch up on the holiday period",
- "bottomLine": "This week's attacks hit state governments, online checkouts and software that many US companies rely on. Three need a same-day check: PaperCut, HaloPSA and ServiceNow.",
+ "updated": "2026-12-29T07:10:00Z",
+ "period": "Covers December 28 and early December 29, plus one hospital story from December 26",
+ "bottomLine": "Three supplier problems need attention today: replace passwords stored in Citrix's device management cloud, install the new PaperCut fix, and ask your IT provider about HaloPSA.",
  "stories": [
   {
-   "headline": "Print servers running PaperCut are under attack, with a fix due this evening",
-   "what": "Attackers are using AI-built methods to break into PaperCut NG and MF print servers that can be reached from the internet. The fix is due at 5 PM Central on December 28.",
-   "why": "PaperCut expects criminals to work out the fix within one or two days. Ask IT whether you run it, and take it off the internet until it is updated.",
-   "action": "Act today",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-24",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-24",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    }
-   ]
-  },
-  {
-   "headline": "HaloPSA, a tool used by IT support firms, went offline after a break-in method was published",
-   "what": "A researcher released a way to take over HaloPSA servers without a login. Halo took every hosted customer offline, and later reported them patched and restored.",
-   "why": "These systems can hold passwords for many clients at once. Ask your IT provider whether it uses HaloPSA, and whether it runs its own copy, which it must fix itself. No break-ins had been reported at the time of the article.",
+   "headline": "Citrix says a hacker copied customer data and passwords from a cloud service",
+   "what": "The breach hit Citrix Endpoint Management, which companies use to manage employee phones and laptops. Depending on the customer, stolen data includes names, device locations, passwords and access keys.",
+   "why": "Citrix tells every customer of this cloud service to replace all credentials stored in it, even if they were not contacted. It has not said how many customers were affected.",
    "action": "Act today",
    "sources": [
     {
      "name": "The Hacker News",
-     "date": "2026-12-28",
-     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-    },
-    {
-     "name": "Brandefense (service restored)",
-     "date": "2026-12-28",
-     "url": "https://brandefense.io/security-news/halopsa-halo2shell-service-restoration/"
+     "date": "2026-12-29",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     }
    ]
   },
   {
-   "headline": "ServiceNow flaw was used in attacks, and companies that host it themselves must install the fix",
-   "what": "The flaw lets attackers run their own code on ServiceNow without a login. ServiceNow says it saw limited attacks before the fix, and has already updated the systems it hosts.",
-   "why": "CISA, the US cyber agency, gave federal agencies until December 25 to fix it and urged private companies to move quickly too. Ask IT whether you host your own copy and whether it is updated.",
+   "headline": "PaperCut releases its fix for print servers under attack",
+   "what": "Updates for PaperCut NG and MF are now available, closing seven security flaws. Attackers combined up to four of them to take over servers in what PaperCut calls a small number of targeted attacks.",
+   "why": "Ask IT to install the update today. PaperCut says to check every server for signs of a break-in too, because updating does not undo one. Version 24 and older will not get a fix and must be upgraded.",
    "action": "Act today",
    "sources": [
     {
+     "name": "The Hacker News",
+     "date": "2026-12-29",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    }
+   ]
+  },
+  {
+   "headline": "Attackers are now breaking into HaloPSA, a tool used by IT support firms",
+   "what": "Halo confirms attacks on some customers that run their own copy and had not updated it. Security firm Huntress has seen at least one organization hit. Halo says the copies it hosts are fixed and show no sign of a break-in.",
+   "why": "One compromised IT provider can give attackers a path to its clients. Ask yours whether it runs its own copy, when it was updated and whether it was checked for intruders.",
+   "action": "Act today",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-29",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
      "name": "BleepingComputer",
-     "date": "2026-12-23",
-     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+     "date": "2026-12-28",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    }
+   ]
+  },
+  {
+   "headline": "SonicWall remote access flaw is being attacked, with a federal deadline of December 31",
+   "what": "CISA, the US cyber agency, added a critical flaw in SonicWall SMA 1000 devices to its list of flaws used in real attacks. It lets an outsider who can reach the management screen get past the login.",
+   "why": "The deadline binds only federal agencies, but it is a sensible target for any company. Ask IT whether you use these devices, whether they are updated, and whether the management screen is off the internet.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "CISA alert (Vulners copy)",
+     "date": "2026-12-28",
+     "url": "https://vulners.com/cisa/CISA:93D72AFC2BFDCD9B3C4B36438530FE42"
+    },
+    {
+     "name": "Asume Tech (deadline)",
+     "date": "2026-12-29",
+     "url": "https://asumetech.com/2026/12/29/cisa-kev-sonicwall-sma1000-movable-type-rocket-te-web/"
     },
     {
      "name": "The Hacker News",
      "date": "2026-12-18",
-     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
     }
    ]
   },
   {
-   "headline": "Stolen Ivanti passwords were used to enter customers' Microsoft systems",
-   "what": "Attackers reached a database of customer credentials at Ivanti, an IT service desk supplier, then used them to search customers' mailboxes. Ivanti shut the cloud service down on December 21.",
-   "why": "Hundreds of customers reported attempts. If you use Ivanti's cloud service desk, treat every password or key shared with it as stolen and replace it.",
+   "headline": "Orlando Health is still recovering from an attack that used an AI hacking tool",
+   "what": "The Florida hospital system took some IT systems offline on December 20 and moved staff to pen and paper. Emergency rooms stayed open. It believes the attack is contained, and on December 27 was starting to reload its patient records system.",
+   "why": "It says recovery could take from a few days to several weeks, and has not said whether patient data was taken. Ask how long your own business could run on paper.",
+   "action": "Be aware",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-26",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "name": "Becker's Hospital Review",
+     "date": "2026-12-27",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restoring-epic-after-ai-enabled-cyberattack/"
+    }
+   ]
+  },
+  {
+   "headline": "Blackboard confirms a breach behind its worldwide outage",
+   "what": "The online learning platform went offline on December 26 to stop an intruder who got in through a sign-on setup problem. It says a limited number of institutions had data compromised and that it has told them directly.",
+   "why": "Blackboard has not said what data was taken or which institutions were hit. If you use it for teaching or training, confirm whether you were notified and whether your sign-on settings must change.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-28",
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    }
+   ]
+  },
+  {
+   "headline": "Red Hat's Ansible Galaxy, a source of IT automation code, was breached",
+   "what": "Attackers uploaded code built to steal credentials from the service, including keys that link to users' GitHub accounts. It was taken offline on Saturday. Researchers have not established that any GitHub keys were taken or that shared code was altered.",
+   "why": "Many IT teams download code from it to run their systems. Ask yours to cut its link to your GitHub accounts and to list everything downloaded since December 7.",
    "action": "Check exposure",
    "sources": [
     {
      "name": "The Hacker News",
-     "date": "2026-12-23",
-     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-    },
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-22",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+     "date": "2026-12-29",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
     }
    ]
   },
   {
-   "headline": "Cyberattacks disrupt state unemployment systems, and Omaha confirms ransomware",
-   "what": "Kansas's governor says attacks have hit unemployment systems in more than 30 states. Kansas, Missouri and Maryland have declared emergencies. Omaha and Douglas County say data was stolen and they are being extorted.",
-   "why": "Kansas says stolen data includes Social Security numbers of people who filed claims since July 2018. Expect delays in state services, and ask HR to watch for false unemployment claims in employees' names.",
-   "action": "Check exposure",
+   "headline": "Kansas reopens unemployment claims by phone, almost three weeks after a cyberattack",
+   "what": "New claims had been blocked since the system went offline on December 8. Workers can now file by phone and ask for claims to be backdated. The state gave no date for full service.",
+   "why": "Kansas's governor has said similar attacks hit more than 30 states. If you have staff there, expect late claims, and ask HR to watch for false ones in employees' names.",
+   "action": "Be aware",
    "sources": [
+    {
+     "name": "KWCH",
+     "date": "2026-12-28",
+     "url": "https://www.kwch.com/2026/12/28/kansas-department-labor-resumes-unemployment-claim-filing-by-phone-after-cyberattack/"
+    },
     {
      "name": "The Record",
      "date": "2026-12-23",
@@ -89,94 +133,32 @@
    ]
   },
   {
-   "headline": "Card-stealing code found on DigiCert checkout and in scripts used by Barnes & Noble",
-   "what": "Security firm Sansec says criminals tampered with outside services that these websites load, such as translation and privacy tools. The article does not say whether either company has confirmed stolen cards.",
-   "why": "Your payment page can be compromised without anyone touching your own systems. If you sell online, ask which outside scripts run at checkout and who monitors them.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-23",
-     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-    },
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-24",
-     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-    }
-   ]
-  },
-  {
-   "headline": "Guitar Center breach exposed payment cards of about 4.3 million customers",
-   "what": "Attackers used an old server to copy online orders going back to 2015, and obtained the key that unlocked the card numbers. Security codes were not included.",
-   "why": "Old systems and old data turned one break-in into a national incident. Ask what customer payment data you still hold, and which retired systems are still online.",
-   "action": "Be aware",
-   "sources": [
-    {
-     "name": "The Record",
-     "date": "2026-12-22",
-     "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
-    }
-   ]
-  },
-  {
-   "headline": "Voya Financial says attackers took personal data on financial advisors",
-   "what": "Two online portals were breached in October. State filings show names and Social Security numbers of more than 8,400 advisors were exposed. Voya says customer funds were not affected.",
-   "why": "Voya has not said whether customer data was also taken. If it runs a retirement or benefits plan for your company, ask for a written answer.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-23",
-     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-    }
-   ]
-  },
-  {
-   "headline": "Coinbase lost company money to a Christmas Day attack",
-   "what": "Attackers used a flaw in how Coinbase processes deposits. It says the loss was a small amount of its own cash and that customer funds are safe. Outside researchers point to about $80 million in withdrawals, which Coinbase has not confirmed.",
-   "why": "Attackers chose a day when few people were at work. Check who is watching your payment systems over New Year.",
+   "headline": "Microsoft will start switching off an old email sign-in method in late January",
+   "what": "Exchange Online will by default stop accepting basic password sign-in from apps and devices that send email. Companies can turn it back on until mid-March, and a limited exemption runs to March 31.",
+   "why": "Anything still using the old method could stop sending email, and Microsoft says it will not take urgent support requests over it. Ask IT for a list of affected systems now.",
    "action": "Be aware",
    "sources": [
     {
      "name": "BleepingComputer",
-     "date": "2026-12-26",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-    },
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-25",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    }
-   ]
-  },
-  {
-   "headline": "Windows file sharing has a security flaw with no fix yet",
-   "what": "Someone already positioned on the network could read, change or delete shared files without a password. It affects Windows 11 and Windows Server 2022 and 2025.",
-   "why": "Microsoft reports no attacks so far and rates them as less likely. IT can apply temporary protections now, though some slow systems down.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-24",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
-    },
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-24",
-     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+     "date": "2026-12-28",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
     }
    ]
   }
  ],
  "government": {
-  "status": "Hackers broke into a Justice Department emergency messaging system through a Microsoft web server flaw known as NemesIIS, according to the security firm that found the breach. The department confirms an incident on an older system, which is now offline. It has not confirmed reports that data on federal staff was taken.",
-  "text": "Microsoft fixed the flaw on December 8. Security firms have since reported thousands of affected servers. Ask IT to confirm that every public-facing Microsoft web server is updated.",
+  "status": "The US Postal Service says it contained a cyberattack and that mail systems are running normally. A new extortion group, The Cabal, claims to have stolen customer records and passwords. USPS has not confirmed any theft.",
+  "text": "The Record lists USPS among several federal agencies hit recently, including the Treasury, Defense and Justice departments. Until USPS says more, remind staff to be wary of messages that claim to come from it.",
   "sources": [
    {
+    "name": "The Record",
+    "date": "2026-12-22",
+    "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+   },
+   {
     "name": "BleepingComputer",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    "date": "2026-12-22",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
    }
   ]
  },
@@ -184,7 +166,7 @@
   {
    "name": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/",
-   "note": "Read. The homepage copy was undated, so a very recent story may be missing."
+   "note": "Partly read. We found articles by search because the homepage copy has no dates, so a very recent story may be missing."
   },
   {
    "name": "The Record",
@@ -194,17 +176,17 @@
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/",
-   "note": "Read, as of the evening of December 27."
+   "note": "Read, including stories dated December 29."
   },
   {
    "name": "NCSC",
    "url": "https://www.ncsc.gov.uk/",
-   "note": "Partly read. This is the UK cyber agency, so we include its alerts only when they matter to US readers."
+   "note": "Partly read. This is the UK cyber agency. Its lead alert covers the Microsoft web server flaw that Microsoft fixed on December 8, so it is not repeated here."
   },
   {
    "name": "Mandiant",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence",
-   "note": "Partly read. The article list did not load, so we searched for recent reports."
+   "note": "Partly read. The article list did not load, and a search found nothing dated this week."
   },
   {
    "name": "Cisco Talos",
@@ -224,12 +206,12 @@
   {
    "name": "Wiz",
    "url": "https://www.wiz.io/blog",
-   "note": "Read."
+   "note": "Read. Its December 23 report is in the background section."
   },
   {
    "name": "ISACA",
    "url": "https://www.isaca.org/resources/news-and-trends",
-   "note": "Could not be read today. We only reached a maintenance notice and an October copy of its blog."
+   "note": "Partly read. We saw the list of blog posts, but could not open the newest one, dated December 28."
   },
   {
    "name": "Verizon DBIR",
@@ -239,18 +221,18 @@
  ],
  "research": [
   {
+   "title": "Calls for help with break-ins rose sharply this month",
+   "text": "Wiz says weekly requests to its emergency response team rose 4.5 times over three weeks. Much of that came from one flaw in Microsoft web servers, and Wiz says it is too early to call it a lasting trend.",
+   "name": "Wiz",
+   "date": "2026-12-23",
+   "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data"
+  },
+  {
    "title": "Suspected Chinese spies hid inside company network equipment",
    "text": "They targeted telecoms, aerospace and other firms in North America and Europe through SharePoint and Citrix NetScaler. Their code survives NetScaler restarts and updates, so ask IT to check as well as patch.",
    "name": "Mandiant",
    "date": "2026-12-10",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework"
-  },
-  {
-   "title": "One real ransomware attack took about four days from start to finish",
-   "text": "Criminals entered through a flaw in an internet-facing file transfer server, stole about 5 GB, then locked systems. The attack took place in September 2025.",
-   "name": "The DFIR Report",
-   "date": "2026-12-14",
-   "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/"
   },
   {
    "title": "Software flaws are now the most common way in",
