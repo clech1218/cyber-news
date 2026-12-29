@@ -1,4 +1,4 @@
-# Cyber news briefing
+# Cyber News Briefing
 
 The day's most important cybersecurity stories, condensed for US executives.
 
