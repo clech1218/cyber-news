@@ -1,164 +1,172 @@
 {
- "updated": "2026-12-29T07:10:00Z",
- "period": "Covers December 28 and early December 29, plus one hospital story from December 26",
- "bottomLine": "Three supplier problems need attention today: replace passwords stored in Citrix's device management cloud, install the new PaperCut fix, and ask your IT provider about HaloPSA.",
+ "updated": "2026-12-30T07:09:00Z",
+ "period": "Covers December 29 and early December 30, plus one story from December 28",
+ "bottomLine": "Two jobs before the New Year break: update SonicWall remote access devices, and replace passwords stored in Citrix's device management cloud. Attacks on state governments continue, with Wyoming the latest to declare an emergency.",
  "stories": [
   {
-   "headline": "Citrix says a hacker copied customer data and passwords from a cloud service",
-   "what": "The breach hit Citrix Endpoint Management, which companies use to manage employee phones and laptops. Depending on the customer, stolen data includes names, device locations, passwords and access keys.",
-   "why": "Citrix tells every customer of this cloud service to replace all credentials stored in it, even if they were not contacted. It has not said how many customers were affected.",
-   "action": "Act today",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-29",
-     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    }
-   ]
-  },
-  {
-   "headline": "PaperCut releases its fix for print servers under attack",
-   "what": "Updates for PaperCut NG and MF are now available, closing seven security flaws. Attackers combined up to four of them to take over servers in what PaperCut calls a small number of targeted attacks.",
-   "why": "Ask IT to install the update today. PaperCut says to check every server for signs of a break-in too, because updating does not undo one. Version 24 and older will not get a fix and must be upgraded.",
-   "action": "Act today",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-29",
-     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
-    }
-   ]
-  },
-  {
-   "headline": "Attackers are now breaking into HaloPSA, a tool used by IT support firms",
-   "what": "Halo confirms attacks on some customers that run their own copy and had not updated it. Security firm Huntress has seen at least one organization hit. Halo says the copies it hosts are fixed and show no sign of a break-in.",
-   "why": "One compromised IT provider can give attackers a path to its clients. Ask yours whether it runs its own copy, when it was updated and whether it was checked for intruders.",
-   "action": "Act today",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-29",
-     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-    },
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-28",
-     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-    }
-   ]
-  },
-  {
-   "headline": "SonicWall remote access flaw is being attacked, with a federal deadline of December 31",
-   "what": "CISA, the US cyber agency, added a critical flaw in SonicWall SMA 1000 devices to its list of flaws used in real attacks. It lets an outsider who can reach the management screen get past the login.",
-   "why": "The deadline binds only federal agencies, but it is a sensible target for any company. Ask IT whether you use these devices, whether they are updated, and whether the management screen is off the internet.",
+   "headline": "Wyoming declares a state of emergency after a string of cyberattacks",
+   "what": "Attackers stole personal information about state employees and residents on Christmas Day, after earlier attacks this month. More than 30 agencies are being checked or repaired, and the National Guard is helping. Maryland, Missouri and Kansas also declared emergencies this month.",
+   "why": "Officials say the attacks are part of a series that has hit more than 25 states. Business registration and workforce services are affected in Wyoming, but filing deadlines still apply. If you operate there, ask who is handling your filings.",
    "action": "Check exposure",
    "sources": [
     {
-     "name": "CISA alert (Vulners copy)",
-     "date": "2026-12-28",
-     "url": "https://vulners.com/cisa/CISA:93D72AFC2BFDCD9B3C4B36438530FE42"
-    },
-    {
-     "name": "Asume Tech (deadline)",
+     "name": "The Record",
      "date": "2026-12-29",
-     "url": "https://asumetech.com/2026/12/29/cisa-kev-sonicwall-sma1000-movable-type-rocket-te-web/"
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
     },
     {
-     "name": "The Hacker News",
-     "date": "2026-12-18",
-     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+     "name": "BleepingComputer",
+     "date": "2026-12-29",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
     }
    ]
   },
   {
-   "headline": "Orlando Health is still recovering from an attack that used an AI hacking tool",
-   "what": "The Florida hospital system took some IT systems offline on December 20 and moved staff to pen and paper. Emergency rooms stayed open. It believes the attack is contained, and on December 27 was starting to reload its patient records system.",
-   "why": "It says recovery could take from a few days to several weeks, and has not said whether patient data was taken. Ask how long your own business could run on paper.",
+   "headline": "Citrix breach used a flaw that was publicly known for weeks",
+   "what": "Attackers copied customer data and passwords from Citrix Endpoint Management, a cloud service for managing staff phones and laptops. CISA, the US cyber agency, had listed the flaw as used in attacks on November 18, over a month before the December 24 break-in.",
+   "why": "Every customer of this cloud service should replace the passwords, keys and certificates stored in it, even if Citrix has not contacted them. Citrix has not said how many are affected.",
+   "action": "Act today",
+   "sources": [
+    {
+     "name": "The Record",
+     "date": "2026-12-29",
+     "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+    },
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-29",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    }
+   ]
+  },
+  {
+   "headline": "SonicWall remote access devices are under attack, and the federal deadline is December 31",
+   "what": "CISA has confirmed attacks on a flaw in SonicWall SMA 1000 devices that lets outsiders get past the login. Nearly 400 of these devices are visible on the internet, though some may already be fixed.",
+   "why": "The deadline covers federal agencies only, but CISA urges private companies to update as soon as possible. Ask IT to confirm before the New Year break that yours are updated and that the management screen is off the internet.",
+   "action": "Act today",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-29",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-29",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    }
+   ]
+  },
+  {
+   "headline": "Google says a hacker stole code for two of its Gemini 4 AI models",
+   "what": "The intruder got into a testing system on December 24 and 25 through a weakness involving an employee's login. Google says it has seen no sign that customer, user or training data was accessed, or that the models were altered.",
+   "why": "Google reports no effect on its products, so customers have nothing to fix. If your company builds its own AI, check that test systems are protected as well as live ones.",
    "action": "Be aware",
    "sources": [
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-29",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "name": "The Record",
+     "date": "2026-12-29",
+     "url": "https://therecord.media/google-gemini-cyberattack-ai"
+    }
+   ]
+  },
+  {
+   "headline": "Yale New Haven Health to pay $7 million over a breach affecting 5.8 million patients",
+   "what": "Three state attorneys general say an engineer temporarily turned off the second login check on the remote access system, and a hacker who had been trying for about a year then got in. Ransomware followed within two days.",
+   "why": "One temporary change led to a large settlement and five years of required security reviews. Ask who can switch off login protections, who approves it, and how you would know.",
+   "action": "Be aware",
+   "sources": [
+    {
+     "name": "The Record",
+     "date": "2026-12-29",
+     "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+    }
+   ]
+  },
+  {
+   "headline": "Orlando Health aims to restore patient records by Thursday, December 31",
+   "what": "The Florida hospital system has been without its electronic records since taking systems offline on December 20 to fight an attack that used an AI hacking tool. It calls the target \"an aggressive schedule.\"",
+   "why": "Appointments and payroll were also affected. Ask how your company would pay staff and serve customers through an outage of a week or more.",
+   "action": "Be aware",
+   "sources": [
+    {
+     "name": "ClickOrlando",
+     "date": "2026-12-29",
+     "url": "https://www.clickorlando.com/news/local/2026/12/29/orlando-health-records-system-could-be-back-online-by-thursday/"
+    },
     {
      "name": "BleepingComputer",
      "date": "2026-12-26",
      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-    },
-    {
-     "name": "Becker's Hospital Review",
-     "date": "2026-12-27",
-     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restoring-epic-after-ai-enabled-cyberattack/"
     }
    ]
   },
   {
-   "headline": "Blackboard confirms a breach behind its worldwide outage",
-   "what": "The online learning platform went offline on December 26 to stop an intruder who got in through a sign-on setup problem. It says a limited number of institutions had data compromised and that it has told them directly.",
-   "why": "Blackboard has not said what data was taken or which institutions were hit. If you use it for teaching or training, confirm whether you were notified and whether your sign-on settings must change.",
+   "headline": "Microsoft Defender may not block dangerous websites on iPhones",
+   "what": "A new iOS 27 feature that switches from weak Wi-Fi to cellular data can bypass Defender's website blocking. Sites your IT team has blocked, including phishing pages, may still open. Microsoft has not said when a fix will come.",
+   "why": "This affects companies that use Defender's web protection on iPhones. Until it is fixed, staff must turn off the setting, called Connectivity Assist, on each phone themselves.",
    "action": "Check exposure",
    "sources": [
     {
      "name": "BleepingComputer",
-     "date": "2026-12-28",
-     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+     "date": "2026-12-29",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
     }
    ]
   },
   {
-   "headline": "Red Hat's Ansible Galaxy, a source of IT automation code, was breached",
-   "what": "Attackers uploaded code built to steal credentials from the service, including keys that link to users' GitHub accounts. It was taken offline on Saturday. Researchers have not established that any GitHub keys were taken or that shared code was altered.",
-   "why": "Many IT teams download code from it to run their systems. Ask yours to cut its link to your GitHub accounts and to list everything downloaded since December 7.",
+   "headline": "University of Arizona delays classes after a Christmas Eve cyberattack",
+   "what": "The university cut access to systems that need a school login, including Microsoft 365. Campus Wi-Fi was still down on Sunday evening, and there is no firm date for full service. It has not described the attack.",
+   "why": "It is one of several recent attacks on US education, and another timed for a holiday. If you share systems or research with the university, ask whether your data is involved.",
+   "action": "Be aware",
+   "sources": [
+    {
+     "name": "The Record",
+     "date": "2026-12-28",
+     "url": "https://therecord.media/arizona-cyberattack-university-ai"
+    }
+   ]
+  },
+  {
+   "headline": "The group behind Apache software discloses a break-in",
+   "what": "An intruder reached some internal systems, backups and stored passwords at the Apache Software Foundation through a public demo site. The foundation found it on December 8 and does not believe its software was altered.",
+   "why": "Many companies run Apache software, and nothing so far suggests it is unsafe. IT should act if you use Apache Syncope, the login management product involved, which needs an update.",
+   "action": "Be aware",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-30",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    }
+   ]
+  },
+  {
+   "headline": "Anthropic removes hidden device tracking from its Claude desktop app",
+   "what": "The app collected details such as hardware serial numbers and security settings from under 10% of free and individual paid accounts between December 15 and 27. Anthropic says it was testing ways to detect fraud, did not read chats or files, and that it is deleting the data.",
+   "why": "Anthropic says business and government accounts were not included. Staff using personal accounts on work computers may have been, so ask IT to update the app and check your policy on personal AI accounts.",
    "action": "Check exposure",
    "sources": [
     {
      "name": "The Hacker News",
      "date": "2026-12-29",
-     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-    }
-   ]
-  },
-  {
-   "headline": "Kansas reopens unemployment claims by phone, almost three weeks after a cyberattack",
-   "what": "New claims had been blocked since the system went offline on December 8. Workers can now file by phone and ask for claims to be backdated. The state gave no date for full service.",
-   "why": "Kansas's governor has said similar attacks hit more than 30 states. If you have staff there, expect late claims, and ask HR to watch for false ones in employees' names.",
-   "action": "Be aware",
-   "sources": [
-    {
-     "name": "KWCH",
-     "date": "2026-12-28",
-     "url": "https://www.kwch.com/2026/12/28/kansas-department-labor-resumes-unemployment-claim-filing-by-phone-after-cyberattack/"
-    },
-    {
-     "name": "The Record",
-     "date": "2026-12-23",
-     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
-    }
-   ]
-  },
-  {
-   "headline": "Microsoft will start switching off an old email sign-in method in late January",
-   "what": "Exchange Online will by default stop accepting basic password sign-in from apps and devices that send email. Companies can turn it back on until mid-March, and a limited exemption runs to March 31.",
-   "why": "Anything still using the old method could stop sending email, and Microsoft says it will not take urgent support requests over it. Ask IT for a list of affected systems now.",
-   "action": "Be aware",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-28",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
     }
    ]
   }
  ],
  "government": {
-  "status": "The US Postal Service says it contained a cyberattack and that mail systems are running normally. A new extortion group, The Cabal, claims to have stolen customer records and passwords. USPS has not confirmed any theft.",
-  "text": "The Record lists USPS among several federal agencies hit recently, including the Treasury, Defense and Justice departments. Until USPS says more, remind staff to be wary of messages that claim to come from it.",
+  "status": "On December 29, CISA added four more flaws to its list of those used in real attacks and gave federal agencies until January 1 to deal with them. They affect GLPI, which IT teams use to track equipment, CAREL systems that control refrigeration and heating, and a tool that checks web pages.",
+  "text": "Fixes are available for all four. The CAREL flaw matters most to grocery, food storage and building operators, because an attacker could change temperatures and alarms. Ask facilities teams whether you use it and whether it can be reached from the internet.",
   "sources": [
    {
-    "name": "The Record",
-    "date": "2026-12-22",
-    "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
-   },
-   {
-    "name": "BleepingComputer",
-    "date": "2026-12-22",
-    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    "name": "The Hacker News",
+    "date": "2026-12-30",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
    }
   ]
  },
@@ -171,17 +179,17 @@
   {
    "name": "The Record",
    "url": "https://therecord.media/",
-   "note": "Read, as of 9 AM Central on December 28."
+   "note": "Read, as of 11:49 PM Central on December 29."
   },
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/",
-   "note": "Read, including stories dated December 29."
+   "note": "Read, including stories dated December 30."
   },
   {
    "name": "NCSC",
    "url": "https://www.ncsc.gov.uk/",
-   "note": "Partly read. This is the UK cyber agency. Its lead alert covers the Microsoft web server flaw that Microsoft fixed on December 8, so it is not repeated here."
+   "note": "Partly read. This is the UK cyber agency. Its lead alert still covers the Microsoft web server flaw that Microsoft fixed on December 8, so it is not repeated here."
   },
   {
    "name": "Mandiant",
@@ -206,12 +214,12 @@
   {
    "name": "Wiz",
    "url": "https://www.wiz.io/blog",
-   "note": "Read. Its December 23 report is in the background section."
+   "note": "Read. Nothing new since December 23. That report is in the background section."
   },
   {
    "name": "ISACA",
    "url": "https://www.isaca.org/resources/news-and-trends",
-   "note": "Partly read. We saw the list of blog posts, but could not open the newest one, dated December 28."
+   "note": "Partly read. We saw the list of blog posts, but could not find a link to the newest one, dated December 29."
   },
   {
    "name": "Verizon DBIR",
