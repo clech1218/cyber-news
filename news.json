@@ -1,141 +1,146 @@
 {
- "updated": "2026-12-31T07:09:00Z",
- "period": "Covers December 30 and early December 31",
- "bottomLine": "Before the holiday, confirm that VMware, PaperCut, Trellix and SonicWall products are updated, because all four are under attack. In the new year, ask for a plan to replace the encryption methods US agencies now say are at risk.",
+ "updated": "2027-01-01T07:09:00Z",
+ "period": "Covers December 31 and early January 1",
+ "bottomLine": "If you connect Foxit's PDF software to Microsoft sign-in, have IT revoke its access key today. Virginia is the latest state to declare a cyber emergency, and NIST has set the end of 2027 as the cutoff for some common encryption.",
  "stories": [
   {
-   "headline": "US agencies name the encryption methods companies should replace first",
-   "what": "Five agencies, including the NSA and CISA, say recent discoveries by AI labs, including OpenAI and Anthropic, put some widely used encryption at risk. They have not reported any attacks, and say their view of the threat has not changed since early December, but that replacement is now more urgent.",
-   "why": "The methods protect many websites, remote logins and software updates. Ask IT and key suppliers where you use them and for a plan to move to the newer NIST standards, starting with your most sensitive data. The agencies set no date.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "NSA joint statement",
-     "date": "2026-12-30",
-     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
-    },
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-30",
-     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
-    },
-    {
-     "name": "The Record",
-     "date": "2026-12-30",
-     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
-    }
-   ]
-  },
-  {
-   "headline": "VMware, PaperCut and Trellix products join the federal list of flaws under attack",
-   "what": "CISA, the US cyber agency, added eight flaws on December 30. They affect VMware vCenter, which runs company servers, PaperCut print software, and Trellix HX, a security monitoring tool. Reports put the federal deadline at January 2.",
-   "why": "Fixes exist for all three, but VMware updates from November do not cover this flaw. Ask IT to confirm the latest versions are installed. The federal deadline for the SonicWall flaw we covered yesterday is today.",
+   "headline": "Hackers used a breach at PDF software maker Foxit to get into customers' Microsoft accounts",
+   "what": "Foxit says attackers reached some customers' settings and access keys through its Admin Console. Security firm Huntress saw one attacker use such keys to sign in to 100 organizations' Microsoft systems in 16 minutes on December 31.",
+   "why": "Foxit's fix does not cancel keys that were already stolen. If you connect Foxit to Microsoft sign-in, ask IT to revoke that key today and check the sign-in records. Foxit has not said how many customers are affected.",
    "action": "Act today",
    "sources": [
     {
-     "name": "Karmactive",
-     "date": "2026-12-30",
-     "url": "https://www.karmactive.com/cisa-known-exploited-vulnerabilities-trellix-papercut-vmware/"
-    },
-    {
-     "name": "Secure (VMware and deadline)",
-     "date": "2026-12-30",
-     "url": "https://www.secure.com/news/vcenter-sendmail-vulnerability"
-    },
-    {
-     "name": "BleepingComputer (SonicWall)",
-     "date": "2026-12-29",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+     "name": "The Hacker News",
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     }
    ]
   },
   {
-   "headline": "Zoho says hackers copied customer records after tricking two employees",
-   "what": "The business software company says names, contact details, invoices and contract information were likely taken. It says passwords, card numbers and the data customers keep in its apps were not exposed.",
-   "why": "Details like these make fake invoices convincing. If you use Zoho, tell finance to confirm any change of bank details by calling a number they already have. Zoho has not said how many customers are affected.",
+   "headline": "Virginia declares a state of emergency over cyberattacks",
+   "what": "Attacks on December 24 and 25 hit social services systems, and another hit a supplier that runs the state's outdoor licensing site. Virginia is at least the fifth state to take this step in December. It is activating the National Guard and approving up to $12 million.",
+   "why": "The state is still working out the effect on residents, and the reports do not say whether data was stolen. If you operate in Virginia or supply the state, ask whether your data or services are involved.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2026-12-31",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    },
+    {
+     "name": "Virginia Mercury",
+     "date": "2026-12-31",
+     "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+    }
+   ]
+  },
+  {
+   "headline": "There is now a date for replacing at-risk encryption: the end of 2027",
+   "what": "NIST, the US standards agency, says some of the most common encryption methods should no longer be used for new protection after December 31, 2027. Older RSA encryption at today's usual strength has until the end of 2032.",
+   "why": "These dates are not law by themselves, but contracts and compliance rules often follow NIST. Ask IT for a list of where you use the P-256 and Ed25519 methods, and ask key suppliers for their plans.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "NIST",
+     "date": "2026-12-30",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-31",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    }
+   ]
+  },
+  {
+   "headline": "ZeroTier breach may have exposed keys to customers' private networks",
+   "what": "ZeroTier, whose software links offices and devices over the internet, says attackers got into its systems between December 18 and 22. It cannot confirm whether network keys were taken, and says it has no evidence they were.",
+   "why": "Someone with those keys could add their own device to your network. ZeroTier urges everyone using its hosted service to rebuild their networks and reset login codes. Ask IT whether any team uses it.",
    "action": "Check exposure",
    "sources": [
     {
      "name": "The Hacker News",
      "date": "2026-12-31",
-     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
     }
    ]
   },
   {
-   "headline": "One attacker got into 94 unpatched Citrix gateways in eight seconds",
-   "what": "Security firm SOCRadar says the attacker scanned more than 9,000 Citrix NetScaler devices, which staff use to connect remotely, on December 24. The flaw has had a fix since August. The countries named do not include the US.",
-   "why": "This is separate from the Citrix cloud breach. Automated tools now find any device that missed an update almost at once. Ask IT to confirm yours have both the August and the late September fixes.",
-   "action": "Check exposure",
+   "headline": "TriHealth in Cincinnati says files were stolen in a cyberattack",
+   "what": "The health system says someone got in on December 28 and copied and removed files. Patient care was not affected, and appointments are going ahead. It is still working out what information was taken.",
+   "why": "If TriHealth provides care or services to your employees, tell them to be wary of unexpected calls or messages asking for financial details.",
+   "action": "Be aware",
    "sources": [
     {
-     "name": "The Hacker News",
-     "date": "2026-12-30",
-     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+     "name": "Cincinnati Enquirer, via Yahoo",
+     "date": "2026-12-31",
+     "url": "https://www.yahoo.com/news/us/articles/trihealth-hit-cyberattack-companys-files-004034831.html"
     }
    ]
   },
   {
-   "headline": "Fake IT support callers took 44 GB of company files in about 80 minutes",
-   "what": "Attackers posed as IT support in chats and calls, and talked employees into running remote access tools. They then copied mailboxes, Office files and QuickBooks data to cloud storage, according to researchers at Palo Alto Networks.",
-   "why": "The theft used a normal Microsoft tool, so it can look like routine work. Tell staff how your real IT team makes contact, and to hang up and call back on a known number.",
+   "headline": "Orlando Health's patient records are back after 11 days offline",
+   "what": "The hospital system restored its main records system across all sites on December 31. Pharmacy, imaging and lab systems are still being reconnected in stages, so some staff remain on backup procedures.",
+   "why": "Even with the main system back, full recovery takes longer. Ask how your own recovery plan handles the smaller systems that connect to the big ones.",
+   "action": "Be aware",
+   "sources": [
+    {
+     "name": "Becker's Hospital Review",
+     "date": "2026-12-31",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack/"
+    }
+   ]
+  },
+  {
+   "headline": "Anthropic says it blocked attacks around the time Google's AI code was stolen",
+   "what": "The maker of Claude says the attempts failed. Reuters, citing an unnamed source, reported that no code, customer data or AI models were taken. It is not clear whether the same attacker targeted both companies.",
+   "why": "AI suppliers are now targets in their own right. Ask yours how they protect your data, and what they would tell you after a breach.",
    "action": "Be aware",
    "sources": [
     {
      "name": "BleepingComputer",
-     "date": "2026-12-30",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+     "date": "2026-12-31",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2026-12-31",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
     }
    ]
   },
   {
-   "headline": "Ubiquiti fixes critical flaws in UniFi office network equipment",
-   "what": "The updates close 10 flaws in UniFi routers, firewalls, storage and camera recorders. The worst could expose information or let someone get past the login. There is no evidence of attacks so far.",
-   "why": "This equipment is often found in small and branch offices, where updates are easily missed. Ask IT to check every site, including any that a contractor set up.",
-   "action": "Check exposure",
+   "headline": "GitHub fixes a flaw that could have let attackers tamper with software builds",
+   "what": "The flaw was in GitHub Actions, which many companies use to build and release software. The urgent repair slowed the service on December 30. GitHub says it is working normally again.",
+   "why": "GitHub says customers do not need to do anything, and the report does not mention any attacks. If a software release was delayed this week, this may be why. GitHub has promised more detail.",
+   "action": "Be aware",
    "sources": [
     {
      "name": "The Hacker News",
-     "date": "2026-12-30",
-     "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
-    }
-   ]
-  },
-  {
-   "headline": "Old Linux flaw lets someone with basic access take full control",
-   "what": "The flaw affects many common versions, including Ubuntu Desktop, Red Hat Enterprise Linux 8 and 9, and Amazon Linux. An attacker must already have a foothold on the machine. The article reports no attacks, and the researchers have not released their method.",
-   "why": "Linux runs many company servers and cloud systems. A fix came out on December 8, so ask IT when it will reach yours, starting with machines that many people share.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-30",
-     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
-    }
-   ]
-  },
-  {
-   "headline": "Malware has infected thousands of iPhones through fake video and book sites",
-   "what": "It steals saved passwords, notes, photos from messaging apps and cryptocurrency wallets. Security firm iVerify found infections in more than 90 countries. The article gives no US figure.",
-   "why": "Visiting a bad site can be enough on a phone that is out of date. Ask staff to install iOS 27.3.1, or 18.7.13 on older phones, before the holiday weekend.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-30",
-     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+     "date": "2026-12-31",
+     "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
     }
    ]
   }
  ],
  "government": {
-  "status": "A cyberattack has taken down the Rhode Island court system's website, email and online filing since December 27. Most court dates are suspended until January 6, though emergency matters continue. Officials have not said whether it was ransomware, and no group has claimed it.",
-  "text": "Federal agencies are helping with the recovery. If your company has a case in Rhode Island, ask your lawyers which dates and filings have moved.",
+  "status": "On December 31, CISA, the US cyber agency, added the HaloPSA flaw to its list of flaws used in real attacks. HaloPSA is a tool used by IT support firms. Federal agencies reportedly have until January 3 to fix it.",
+  "text": "Federal deadlines for the VMware and Trellix flaws, and for two of the PaperCut flaws, fall on January 2. They bind only federal agencies, but all of these flaws are on the list because they are being attacked. Ask IT and your IT provider to confirm they are fixed.",
   "sources": [
    {
-    "name": "The Record",
-    "date": "2026-12-30",
-    "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    "name": "CISA alert (Vulners copy)",
+    "date": "2026-12-31",
+    "url": "https://vulners.com/cisa/CISA:E2CE209FB74EB6078271CA99A8476DE0"
+   },
+   {
+    "name": "Teck Hustlers (HaloPSA deadline)",
+    "date": "2027-01-01",
+    "url": "https://teckhustlers.com/cisa-halopsa-halo2shell-kev-federal-deadline/"
+   },
+   {
+    "name": "The Hacker News",
+    "date": "2026-12-31",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
    }
   ]
  },
@@ -148,17 +153,17 @@
   {
    "name": "The Record",
    "url": "https://therecord.media/",
-   "note": "Read, as of 11:50 PM Central on December 30."
+   "note": "Read, as of 11:52 PM Central on December 31. Its newest stories are about Europe and do not mention an effect on US readers."
   },
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/",
-   "note": "Read. We found one story dated December 31 by search, so another very recent one may be missing."
+   "note": "Read. We found one story dated January 1 by search, so another very recent one may be missing."
   },
   {
    "name": "NCSC",
    "url": "https://www.ncsc.gov.uk/",
-   "note": "Partly read. This is the UK cyber agency. On December 30 it backed the US encryption advice in our top story, and its own timeline has not changed."
+   "note": "Partly read. This is the UK cyber agency. It shows nothing new since its December 30 statement on encryption."
   },
   {
    "name": "Mandiant",
@@ -188,7 +193,7 @@
   {
    "name": "ISACA",
    "url": "https://www.isaca.org/resources/news-and-trends",
-   "note": "Partly read. We saw the list of blog posts, but did not open the newest one, dated December 30."
+   "note": "Could not be read today. We only reached an October copy of its blog."
   },
   {
    "name": "Verizon DBIR",
@@ -198,7 +203,7 @@
  ],
  "research": [
   {
-   "title": "Calls for help with break-ins rose sharply this month",
+   "title": "Calls for help with break-ins rose sharply in December",
    "text": "Wiz says weekly requests to its emergency response team rose 4.5 times over three weeks. Much of that came from one flaw in Microsoft web servers, and Wiz says it is too early to call it a lasting trend.",
    "name": "Wiz",
    "date": "2026-12-23",
