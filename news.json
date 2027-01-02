@@ -1,141 +1,136 @@
 {
- "updated": "2026-12-31T07:09:00Z",
- "period": "Covers December 30 and early December 31",
- "bottomLine": "Before the holiday, confirm that VMware, PaperCut, Trellix and SonicWall products are updated, because all four are under attack. In the new year, ask for a plan to replace the encryption methods US agencies now say are at risk.",
+ "updated": "2027-01-02T07:09:00Z",
+ "period": "Covers January 1 and early January 2, plus two stories from December 30 and 31",
+ "bottomLine": "Three suppliers need a check today. Delete any login keys shared with Foxit, replace passwords typed into Zapier workflows, and ask your IT provider whether its HaloPSA system is updated.",
  "stories": [
   {
-   "headline": "US agencies name the encryption methods companies should replace first",
-   "what": "Five agencies, including the NSA and CISA, say recent discoveries by AI labs, including OpenAI and Anthropic, put some widely used encryption at risk. They have not reported any attacks, and say their view of the threat has not changed since early December, but that replacement is now more urgent.",
-   "why": "The methods protect many websites, remote logins and software updates. Ask IT and key suppliers where you use them and for a plan to move to the newer NIST standards, starting with your most sensitive data. The agencies set no date.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "NSA joint statement",
-     "date": "2026-12-30",
-     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
-    },
-    {
-     "name": "BleepingComputer",
-     "date": "2026-12-30",
-     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
-    },
-    {
-     "name": "The Record",
-     "date": "2026-12-30",
-     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
-    }
-   ]
-  },
-  {
-   "headline": "VMware, PaperCut and Trellix products join the federal list of flaws under attack",
-   "what": "CISA, the US cyber agency, added eight flaws on December 30. They affect VMware vCenter, which runs company servers, PaperCut print software, and Trellix HX, a security monitoring tool. Reports put the federal deadline at January 2.",
-   "why": "Fixes exist for all three, but VMware updates from November do not cover this flaw. Ask IT to confirm the latest versions are installed. The federal deadline for the SonicWall flaw we covered yesterday is today.",
+   "headline": "Foxit breach grows: sign-on settings for about 11,000 organizations may be exposed",
+   "what": "The PDF and e-signature company says it has not fully contained the attack. It estimates that up to 5,000 organizations may have had login keys exposed, and 114 have reported that someone used or tried to use theirs.",
+   "why": "The stolen keys can open a customer's Microsoft, Google or Okta systems. If you use Foxit, ask IT to delete every key shared with it, keep the connection paused, and check sign-in records. E-signature users should also change passwords and replace any access keys.",
    "action": "Act today",
    "sources": [
     {
-     "name": "Karmactive",
-     "date": "2026-12-30",
-     "url": "https://www.karmactive.com/cisa-known-exploited-vulnerabilities-trellix-papercut-vmware/"
+     "name": "Foxit statement, via Yahoo Finance",
+     "date": "2027-01-01",
+     "url": "https://finance.yahoo.com/technology/articles/foxit-provides-cybersecurity-incident-investigation-001400528.html"
     },
     {
-     "name": "Secure (VMware and deadline)",
-     "date": "2026-12-30",
-     "url": "https://www.secure.com/news/vcenter-sendmail-vulnerability"
-    },
-    {
-     "name": "BleepingComputer (SonicWall)",
-     "date": "2026-12-29",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+     "name": "The Hacker News",
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     }
    ]
   },
   {
-   "headline": "Zoho says hackers copied customer records after tricking two employees",
-   "what": "The business software company says names, contact details, invoices and contract information were likely taken. It says passwords, card numbers and the data customers keep in its apps were not exposed.",
-   "why": "Details like these make fake invoices convincing. If you use Zoho, tell finance to confirm any change of bank details by calling a number they already have. Zoho has not said how many customers are affected.",
-   "action": "Check exposure",
+   "headline": "Zapier breach may have exposed passwords and keys to other business apps",
+   "what": "Zapier connects business apps so that tasks run automatically. It says someone used an employee's account to look through customer records and workflow settings between March and July 2026. It has not said how many customers are affected.",
+   "why": "Passwords or keys typed directly into a workflow step should be treated as exposed. Zapier says logins saved through its standard app connections show no sign of exposure. Ask who in your company uses Zapier, then replace any keys they typed in.",
+   "action": "Act today",
    "sources": [
     {
      "name": "The Hacker News",
-     "date": "2026-12-31",
-     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
     }
    ]
   },
   {
-   "headline": "One attacker got into 94 unpatched Citrix gateways in eight seconds",
-   "what": "Security firm SOCRadar says the attacker scanned more than 9,000 Citrix NetScaler devices, which staff use to connect remotely, on December 24. The flaw has had a fix since August. The countries named do not include the US.",
-   "why": "This is separate from the Citrix cloud breach. Automated tools now find any device that missed an update almost at once. Ask IT to confirm yours have both the August and the late September fixes.",
-   "action": "Check exposure",
+   "headline": "HaloPSA attacks continue, with a federal deadline of January 3",
+   "what": "HaloPSA is a tool IT support firms use to manage clients. Attackers are breaking into some copies that customers run themselves and have not updated. CISA, the US cyber agency, has ordered federal agencies to fix theirs by Sunday.",
+   "why": "A break-in at your IT provider can become a break-in at your company. Ask whether your provider runs its own copy of HaloPSA and whether it is updated.",
+   "action": "Act today",
    "sources": [
     {
      "name": "The Hacker News",
-     "date": "2026-12-30",
-     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     }
    ]
   },
   {
-   "headline": "Fake IT support callers took 44 GB of company files in about 80 minutes",
-   "what": "Attackers posed as IT support in chats and calls, and talked employees into running remote access tools. They then copied mailboxes, Office files and QuickBooks data to cloud storage, according to researchers at Palo Alto Networks.",
-   "why": "The theft used a normal Microsoft tool, so it can look like routine work. Tell staff how your real IT team makes contact, and to hang up and call back on a known number.",
+   "headline": "Attack on a city software supplier disrupts utility payments in several states",
+   "what": "Caselle, which runs billing for local governments, took services offline on Christmas Day. At least 18 cities and utility districts in nine states appear to be affected. Some say customer names, addresses and billing histories were accessed.",
+   "why": "As of December 30, residents still could not pay online. If your sites get bills from a small city or utility district, ask accounts payable to check for missed payments, and be wary of messages asking you to pay another way.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "DysruptionHub",
+     "date": "2026-12-30",
+     "url": "https://dysruptionhub.com/caselle-cyberattack-utility-payments/"
+    }
+   ]
+  },
+  {
+   "headline": "Vail Resorts data on 8.9 million guests is now public",
+   "what": "A criminal group published names, contact details, birth dates and partial card details in December. The breach-tracking site Have I Been Pwned has now confirmed the link to Vail. Vail says its resorts were not disrupted.",
+   "why": "The group targeted the single sign-on logins that staff use to reach many systems, and dozens of firms were hit in the same campaign. Ask IT how yours are protected against phishing.",
    "action": "Be aware",
    "sources": [
     {
      "name": "BleepingComputer",
-     "date": "2026-12-30",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+     "date": "2026-12-31",
+     "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
     }
    ]
   },
   {
-   "headline": "Ubiquiti fixes critical flaws in UniFi office network equipment",
-   "what": "The updates close 10 flaws in UniFi routers, firewalls, storage and camera recorders. The worst could expose information or let someone get past the login. There is no evidence of attacks so far.",
-   "why": "This equipment is often found in small and branch offices, where updates are easily missed. Ask IT to check every site, including any that a contractor set up.",
-   "action": "Check exposure",
+   "headline": "Southern Farm Bureau Life still has online services down after an attempted attack",
+   "what": "The Mississippi insurer, which sells in 11 states, shut systems down on December 18 after spotting suspicious activity. It suspects an AI-based threat. It began restoring services on December 28, but some were still unavailable on January 1.",
+   "why": "It says it knows of no compromise of customers' personal information so far, though it is still investigating. Shutting down early can protect data, but the outage can last weeks. Ask whether your plans allow for that.",
+   "action": "Be aware",
    "sources": [
     {
-     "name": "The Hacker News",
-     "date": "2026-12-30",
-     "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+     "name": "DysruptionHub",
+     "date": "2027-01-01",
+     "url": "https://dysruptionhub.com/southern-farm-bureau-life-cyber-incident/"
     }
    ]
   },
   {
-   "headline": "Old Linux flaw lets someone with basic access take full control",
-   "what": "The flaw affects many common versions, including Ubuntu Desktop, Red Hat Enterprise Linux 8 and 9, and Amazon Linux. An attacker must already have a foothold on the machine. The article reports no attacks, and the researchers have not released their method.",
-   "why": "Linux runs many company servers and cloud systems. A fix came out on December 8, so ask IT when it will reach yours, starting with machines that many people share.",
+   "headline": "Hacked websites can attack iPhones that are missing December's update",
+   "what": "Simply visiting one of the sites is enough. The attackers appear to want the browser data that keeps people signed in, which can get around passwords and login codes. The sites found so far are mostly aimed at Turkish speakers, and no theft is confirmed.",
+   "why": "The method is public, so others may copy it. Ask IT to require iOS 27.3.1 or later on any iPhone that reaches company email or files.",
    "action": "Check exposure",
    "sources": [
     {
      "name": "BleepingComputer",
-     "date": "2026-12-30",
-     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+     "date": "2027-01-01",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "name": "The Hacker News",
+     "date": "2027-01-02",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     }
    ]
   },
   {
-   "headline": "Malware has infected thousands of iPhones through fake video and book sites",
-   "what": "It steals saved passwords, notes, photos from messaging apps and cryptocurrency wallets. Security firm iVerify found infections in more than 90 countries. The article gives no US figure.",
-   "why": "Visiting a bad site can be enough on a phone that is out of date. Ask staff to install iOS 27.3.1, or 18.7.13 on older phones, before the holiday weekend.",
+   "headline": "Anthropic says it shared Claude chat titles with an outside firm by mistake",
+   "what": "For more than two years, titles of chats and projects went to Sift, a company that helps detect fraud. Full conversations were not shared. Anthropic is fixing the error and working with Sift to delete the data.",
+   "why": "Titles can repeat what a user typed, so they may hint at confidential work. The web and desktop apps were affected on all plans, but the developer service and government version were not. Ask whether your staff use Claude for sensitive topics.",
    "action": "Check exposure",
    "sources": [
     {
      "name": "The Hacker News",
-     "date": "2026-12-30",
-     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     }
    ]
   }
  ],
  "government": {
-  "status": "A cyberattack has taken down the Rhode Island court system's website, email and online filing since December 27. Most court dates are suspended until January 6, though emergency matters continue. Officials have not said whether it was ransomware, and no group has claimed it.",
-  "text": "Federal agencies are helping with the recovery. If your company has a case in Rhode Island, ask your lawyers which dates and filings have moved.",
+  "status": "Michigan's largest circuit court, which serves Detroit, was attacked on December 29. Jury trials set for January 4 to 15 are postponed. Its website, phones and email were down as of December 31, and it plans to reopen for most business on January 5.",
+  "text": "Montana's state government also reported a security incident this week and asked employees to reset their passwords. It says systems are back to normal, but did not answer whether personal information was accessed. If you have a case in Detroit, ask your lawyers what has moved.",
   "sources": [
    {
-    "name": "The Record",
-    "date": "2026-12-30",
-    "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    "name": "DysruptionHub",
+    "date": "2027-01-01",
+    "url": "https://dysruptionhub.com/michigan-third-judicial-circuit-cyberattack/"
+   },
+   {
+    "name": "Daily Inter Lake",
+    "date": "2027-01-01",
+    "url": "https://dailyinterlake.com/news/2027/jan/01/government-servers-in-montana-victim-of-security-incident/"
    }
   ]
  },
@@ -148,17 +143,17 @@
   {
    "name": "The Record",
    "url": "https://therecord.media/",
-   "note": "Read, as of 11:50 PM Central on December 30."
+   "note": "Read, as of 11:52 PM Central on January 1. Nothing new since December 31."
   },
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/",
-   "note": "Read. We found one story dated December 31 by search, so another very recent one may be missing."
+   "note": "Read. We found a January 2 story by search, so another very recent one may be missing."
   },
   {
    "name": "NCSC",
    "url": "https://www.ncsc.gov.uk/",
-   "note": "Partly read. This is the UK cyber agency. On December 30 it backed the US encryption advice in our top story, and its own timeline has not changed."
+   "note": "Partly read. This is the UK cyber agency. It shows nothing new since its December 30 statement on encryption."
   },
   {
    "name": "Mandiant",
@@ -188,7 +183,7 @@
   {
    "name": "ISACA",
    "url": "https://www.isaca.org/resources/news-and-trends",
-   "note": "Partly read. We saw the list of blog posts, but did not open the newest one, dated December 30."
+   "note": "Could not be read today. We only reached an October copy of its blog."
   },
   {
    "name": "Verizon DBIR",
@@ -198,7 +193,7 @@
  ],
  "research": [
   {
-   "title": "Calls for help with break-ins rose sharply this month",
+   "title": "Calls for help with break-ins rose sharply in December",
    "text": "Wiz says weekly requests to its emergency response team rose 4.5 times over three weeks. Much of that came from one flaw in Microsoft web servers, and Wiz says it is too early to call it a lasting trend.",
    "name": "Wiz",
    "date": "2026-12-23",
