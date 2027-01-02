@@ -1,14 +1,19 @@
 {
- "updated": "2027-01-01T07:09:00Z",
- "period": "Covers December 31 and early January 1",
- "bottomLine": "If you connect Foxit's PDF software to Microsoft sign-in, have IT revoke its access key today. Virginia is the latest state to declare a cyber emergency, and NIST has set the end of 2027 as the cutoff for some common encryption.",
+ "updated": "2027-01-02T07:09:00Z",
+ "period": "Covers January 1 and early January 2, plus two stories from December 30 and 31",
+ "bottomLine": "Three suppliers need a check today. Delete any login keys shared with Foxit, replace passwords typed into Zapier workflows, and ask your IT provider whether its HaloPSA system is updated.",
  "stories": [
   {
-   "headline": "Hackers used a breach at PDF software maker Foxit to get into customers' Microsoft accounts",
-   "what": "Foxit says attackers reached some customers' settings and access keys through its Admin Console. Security firm Huntress saw one attacker use such keys to sign in to 100 organizations' Microsoft systems in 16 minutes on December 31.",
-   "why": "Foxit's fix does not cancel keys that were already stolen. If you connect Foxit to Microsoft sign-in, ask IT to revoke that key today and check the sign-in records. Foxit has not said how many customers are affected.",
+   "headline": "Foxit breach grows: sign-on settings for about 11,000 organizations may be exposed",
+   "what": "The PDF and e-signature company says it has not fully contained the attack. It estimates that up to 5,000 organizations may have had login keys exposed, and 114 have reported that someone used or tried to use theirs.",
+   "why": "The stolen keys can open a customer's Microsoft, Google or Okta systems. If you use Foxit, ask IT to delete every key shared with it, keep the connection paused, and check sign-in records. E-signature users should also change passwords and replace any access keys.",
    "action": "Act today",
    "sources": [
+    {
+     "name": "Foxit statement, via Yahoo Finance",
+     "date": "2027-01-01",
+     "url": "https://finance.yahoo.com/technology/articles/foxit-provides-cybersecurity-incident-investigation-001400528.html"
+    },
     {
      "name": "The Hacker News",
      "date": "2027-01-01",
@@ -17,130 +22,115 @@
    ]
   },
   {
-   "headline": "Virginia declares a state of emergency over cyberattacks",
-   "what": "Attacks on December 24 and 25 hit social services systems, and another hit a supplier that runs the state's outdoor licensing site. Virginia is at least the fifth state to take this step in December. It is activating the National Guard and approving up to $12 million.",
-   "why": "The state is still working out the effect on residents, and the reports do not say whether data was stolen. If you operate in Virginia or supply the state, ask whether your data or services are involved.",
-   "action": "Check exposure",
+   "headline": "Zapier breach may have exposed passwords and keys to other business apps",
+   "what": "Zapier connects business apps so that tasks run automatically. It says someone used an employee's account to look through customer records and workflow settings between March and July 2026. It has not said how many customers are affected.",
+   "why": "Passwords or keys typed directly into a workflow step should be treated as exposed. Zapier says logins saved through its standard app connections show no sign of exposure. Ask who in your company uses Zapier, then replace any keys they typed in.",
+   "action": "Act today",
    "sources": [
     {
-     "name": "BleepingComputer",
-     "date": "2026-12-31",
-     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
-    },
-    {
-     "name": "Virginia Mercury",
-     "date": "2026-12-31",
-     "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+     "name": "The Hacker News",
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
     }
    ]
   },
   {
-   "headline": "There is now a date for replacing at-risk encryption: the end of 2027",
-   "what": "NIST, the US standards agency, says some of the most common encryption methods should no longer be used for new protection after December 31, 2027. Older RSA encryption at today's usual strength has until the end of 2032.",
-   "why": "These dates are not law by themselves, but contracts and compliance rules often follow NIST. Ask IT for a list of where you use the P-256 and Ed25519 methods, and ask key suppliers for their plans.",
+   "headline": "HaloPSA attacks continue, with a federal deadline of January 3",
+   "what": "HaloPSA is a tool IT support firms use to manage clients. Attackers are breaking into some copies that customers run themselves and have not updated. CISA, the US cyber agency, has ordered federal agencies to fix theirs by Sunday.",
+   "why": "A break-in at your IT provider can become a break-in at your company. Ask whether your provider runs its own copy of HaloPSA and whether it is updated.",
+   "action": "Act today",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    }
+   ]
+  },
+  {
+   "headline": "Attack on a city software supplier disrupts utility payments in several states",
+   "what": "Caselle, which runs billing for local governments, took services offline on Christmas Day. At least 18 cities and utility districts in nine states appear to be affected. Some say customer names, addresses and billing histories were accessed.",
+   "why": "As of December 30, residents still could not pay online. If your sites get bills from a small city or utility district, ask accounts payable to check for missed payments, and be wary of messages asking you to pay another way.",
    "action": "Check exposure",
    "sources": [
     {
-     "name": "NIST",
+     "name": "DysruptionHub",
      "date": "2026-12-30",
-     "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
-    },
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-31",
-     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+     "url": "https://dysruptionhub.com/caselle-cyberattack-utility-payments/"
     }
    ]
   },
   {
-   "headline": "ZeroTier breach may have exposed keys to customers' private networks",
-   "what": "ZeroTier, whose software links offices and devices over the internet, says attackers got into its systems between December 18 and 22. It cannot confirm whether network keys were taken, and says it has no evidence they were.",
-   "why": "Someone with those keys could add their own device to your network. ZeroTier urges everyone using its hosted service to rebuild their networks and reset login codes. Ask IT whether any team uses it.",
-   "action": "Check exposure",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-31",
-     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
-    }
-   ]
-  },
-  {
-   "headline": "TriHealth in Cincinnati says files were stolen in a cyberattack",
-   "what": "The health system says someone got in on December 28 and copied and removed files. Patient care was not affected, and appointments are going ahead. It is still working out what information was taken.",
-   "why": "If TriHealth provides care or services to your employees, tell them to be wary of unexpected calls or messages asking for financial details.",
-   "action": "Be aware",
-   "sources": [
-    {
-     "name": "Cincinnati Enquirer, via Yahoo",
-     "date": "2026-12-31",
-     "url": "https://www.yahoo.com/news/us/articles/trihealth-hit-cyberattack-companys-files-004034831.html"
-    }
-   ]
-  },
-  {
-   "headline": "Orlando Health's patient records are back after 11 days offline",
-   "what": "The hospital system restored its main records system across all sites on December 31. Pharmacy, imaging and lab systems are still being reconnected in stages, so some staff remain on backup procedures.",
-   "why": "Even with the main system back, full recovery takes longer. Ask how your own recovery plan handles the smaller systems that connect to the big ones.",
-   "action": "Be aware",
-   "sources": [
-    {
-     "name": "Becker's Hospital Review",
-     "date": "2026-12-31",
-     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack/"
-    }
-   ]
-  },
-  {
-   "headline": "Anthropic says it blocked attacks around the time Google's AI code was stolen",
-   "what": "The maker of Claude says the attempts failed. Reuters, citing an unnamed source, reported that no code, customer data or AI models were taken. It is not clear whether the same attacker targeted both companies.",
-   "why": "AI suppliers are now targets in their own right. Ask yours how they protect your data, and what they would tell you after a breach.",
+   "headline": "Vail Resorts data on 8.9 million guests is now public",
+   "what": "A criminal group published names, contact details, birth dates and partial card details in December. The breach-tracking site Have I Been Pwned has now confirmed the link to Vail. Vail says its resorts were not disrupted.",
+   "why": "The group targeted the single sign-on logins that staff use to reach many systems, and dozens of firms were hit in the same campaign. Ask IT how yours are protected against phishing.",
    "action": "Be aware",
    "sources": [
     {
      "name": "BleepingComputer",
      "date": "2026-12-31",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
-    },
-    {
-     "name": "The Hacker News",
-     "date": "2026-12-31",
-     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+     "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
     }
    ]
   },
   {
-   "headline": "GitHub fixes a flaw that could have let attackers tamper with software builds",
-   "what": "The flaw was in GitHub Actions, which many companies use to build and release software. The urgent repair slowed the service on December 30. GitHub says it is working normally again.",
-   "why": "GitHub says customers do not need to do anything, and the report does not mention any attacks. If a software release was delayed this week, this may be why. GitHub has promised more detail.",
+   "headline": "Southern Farm Bureau Life still has online services down after an attempted attack",
+   "what": "The Mississippi insurer, which sells in 11 states, shut systems down on December 18 after spotting suspicious activity. It suspects an AI-based threat. It began restoring services on December 28, but some were still unavailable on January 1.",
+   "why": "It says it knows of no compromise of customers' personal information so far, though it is still investigating. Shutting down early can protect data, but the outage can last weeks. Ask whether your plans allow for that.",
    "action": "Be aware",
    "sources": [
     {
+     "name": "DysruptionHub",
+     "date": "2027-01-01",
+     "url": "https://dysruptionhub.com/southern-farm-bureau-life-cyber-incident/"
+    }
+   ]
+  },
+  {
+   "headline": "Hacked websites can attack iPhones that are missing December's update",
+   "what": "Simply visiting one of the sites is enough. The attackers appear to want the browser data that keeps people signed in, which can get around passwords and login codes. The sites found so far are mostly aimed at Turkish speakers, and no theft is confirmed.",
+   "why": "The method is public, so others may copy it. Ask IT to require iOS 27.3.1 or later on any iPhone that reaches company email or files.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "date": "2027-01-01",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
      "name": "The Hacker News",
-     "date": "2026-12-31",
-     "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+     "date": "2027-01-02",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    }
+   ]
+  },
+  {
+   "headline": "Anthropic says it shared Claude chat titles with an outside firm by mistake",
+   "what": "For more than two years, titles of chats and projects went to Sift, a company that helps detect fraud. Full conversations were not shared. Anthropic is fixing the error and working with Sift to delete the data.",
+   "why": "Titles can repeat what a user typed, so they may hint at confidential work. The web and desktop apps were affected on all plans, but the developer service and government version were not. Ask whether your staff use Claude for sensitive topics.",
+   "action": "Check exposure",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "date": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     }
    ]
   }
  ],
  "government": {
-  "status": "On December 31, CISA, the US cyber agency, added the HaloPSA flaw to its list of flaws used in real attacks. HaloPSA is a tool used by IT support firms. Federal agencies reportedly have until January 3 to fix it.",
-  "text": "Federal deadlines for the VMware and Trellix flaws, and for two of the PaperCut flaws, fall on January 2. They bind only federal agencies, but all of these flaws are on the list because they are being attacked. Ask IT and your IT provider to confirm they are fixed.",
+  "status": "Michigan's largest circuit court, which serves Detroit, was attacked on December 29. Jury trials set for January 4 to 15 are postponed. Its website, phones and email were down as of December 31, and it plans to reopen for most business on January 5.",
+  "text": "Montana's state government also reported a security incident this week and asked employees to reset their passwords. It says systems are back to normal, but did not answer whether personal information was accessed. If you have a case in Detroit, ask your lawyers what has moved.",
   "sources": [
    {
-    "name": "CISA alert (Vulners copy)",
-    "date": "2026-12-31",
-    "url": "https://vulners.com/cisa/CISA:E2CE209FB74EB6078271CA99A8476DE0"
-   },
-   {
-    "name": "Teck Hustlers (HaloPSA deadline)",
+    "name": "DysruptionHub",
     "date": "2027-01-01",
-    "url": "https://teckhustlers.com/cisa-halopsa-halo2shell-kev-federal-deadline/"
+    "url": "https://dysruptionhub.com/michigan-third-judicial-circuit-cyberattack/"
    },
    {
-    "name": "The Hacker News",
-    "date": "2026-12-31",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    "name": "Daily Inter Lake",
+    "date": "2027-01-01",
+    "url": "https://dailyinterlake.com/news/2027/jan/01/government-servers-in-montana-victim-of-security-incident/"
    }
   ]
  },
@@ -153,12 +143,12 @@
   {
    "name": "The Record",
    "url": "https://therecord.media/",
-   "note": "Read, as of 11:52 PM Central on December 31. Its newest stories are about Europe and do not mention an effect on US readers."
+   "note": "Read, as of 11:52 PM Central on January 1. Nothing new since December 31."
   },
   {
    "name": "The Hacker News",
    "url": "https://thehackernews.com/",
-   "note": "Read. We found one story dated January 1 by search, so another very recent one may be missing."
+   "note": "Read. We found a January 2 story by search, so another very recent one may be missing."
   },
   {
    "name": "NCSC",
